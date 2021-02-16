@@ -1,0 +1,29 @@
+Lenny went through many updates, and only at v0.3.2 I noticed that semantic versioning works in a completely different way. I guess this system also works.
+
+- **v0.1**
+  - Initial release
+  - Basics, such as the QA system
+- **v0.2**
+  - Some commands such as `exit`
+  - Basic input formatting
+  - Help page
+- **[v0.3.0](https://github.com/JKasCode/lenny-python/releases/tag/v0.3.0)** - 13 Dec 2020 - _first tagged release_
+  - Time commands
+  - Improved help page
+  - Very basic math
+  - Services introduced
+- **[v0.3.1](https://github.com/JKasCode/lenny-python/releases/tag/v0.3.1)** - 14 Dec 2020
+  - `/` commands introduced
+  - Many new commands replacing old input triggers
+  - Optimized a lot of code
+- **[v0.3.2](https://github.com/JKasCode/lenny-python/releases/tag/v0.3.2)** - 16 Dec 2020
+  - Input formatting removes punctuation
+  - `/sqrt` command
+- **[v0.3.3](https://github.com/JKasCode/lenny-python/releases/tag/v0.3.3)** - 1 Jan 2021
+  - Code optimizations
+  - Input formatting converted to module
+  - Moved command function to one file
+- **[v0.3.4](https://github.com/JKasCode/lenny-python/releases/tag/v0.3.4)** - 11 Feb 2021 - **_stable release_**
+  - Code improvements
+  - Introduced reminder
+  - `/cmds` and `/reminder` commands introduced
