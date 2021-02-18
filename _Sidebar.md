@@ -6,7 +6,7 @@ ___
 _Usage instructions:_
 1. Download the `.zip` file of the most [recent version](https://github.com/JKasCode/lenny-python/releases/tag/v0.3.4)
 2. Extract the contents to anywhere you would like
-3. Open a terminal and cd to the Lenny folder (the name should be something like "lenny-python-0.3.4")
+3. Open a terminal and `cd` to the Lenny folder (the name should be something like "lenny-python-0.3.4")
 4. Run this command: `python3 main.py`
 ___
 _Most recent update:_
