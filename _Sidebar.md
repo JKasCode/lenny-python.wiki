@@ -1,7 +1,12 @@
-### Lenny!
+<div align="center">
+<h2>Lenny!</h2>
+<img src="https://img.shields.io/github/issues/JKasCode/lenny-python" alt="open issues"></img> <img src="https://img.shields.io/github/v/tag/JKasCode/lenny-python?label=version" alt="open issues"></img> 
+
 [Home](https://github.com/JKasCode/lenny-python/wiki) - [Commands](https://github.com/JKasCode/lenny-python/wiki/Commands) - [Updates](https://github.com/JKasCode/lenny-python/wiki/Update-log)
 
 **v0.3.4** - a KasCode project
+</div>
+
 ___
 _Usage instructions:_
 1. Download the `.zip` file of the most [recent version](https://github.com/JKasCode/lenny-python/releases/tag/v0.3.4)
