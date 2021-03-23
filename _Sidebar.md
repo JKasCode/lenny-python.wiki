@@ -4,7 +4,6 @@
 
 [Home](https://github.com/JKasCode/lenny-python/wiki) - [Commands](https://github.com/JKasCode/lenny-python/wiki/Commands) - [Updates](https://github.com/JKasCode/lenny-python/wiki/Update-log)
 
-**v0.3.4** - a KasCode project
 </div>
 
 ___
