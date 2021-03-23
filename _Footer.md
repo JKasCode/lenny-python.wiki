@@ -1,1 +1,1 @@
-**Lenny** Python v0.3.4 - a KasCode project
+**Lenny** <img src="https://img.shields.io/github/v/tag/JKasCode/lenny-python?label=version" alt="open issues"></img>  - a KasCode project
