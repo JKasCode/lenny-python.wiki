@@ -1,1 +1,0 @@
-**Lenny** <img src="https://img.shields.io/github/v/tag/JKasCode/lenny-python?label=version" alt="open issues"></img>  - a KasCode project
