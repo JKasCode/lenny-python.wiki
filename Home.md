@@ -10,7 +10,8 @@ Lenny also has various commands that can be quite useful!
 ***
 ### Using Lenny
 Another key feature of Lenny is the easy usage. Follow these steps below to get started:
- 1. Download the `.zip` file of the most recent version
- 2. Extract the contents to anywhere you would like
- 3. Open a terminal and `cd` to the Lenny folder (the name should be something like "lenny-python-0.3.4")
- 4. Run this command: `python3 main.py`
+1. Run this in Terminal: `git clone https://github.com/JKasCode/lenny-python.git`
+2. `cd` to the repository: `cd lenny-python`
+3. Run this command: `python3 main.py`
+
+Stable version of Lenny is on the _main_ branch. `git switch (branch name)` to use a newer or different version!
